@@ -41,9 +41,3 @@ All business logic will be implemented in the service layer, which will expose c
 The third layer is the data access layer, where we will interact directly with the database.
 
 You can learn more about the three-tier architecture in this [article from IBM.](https://www.ibm.com/topics/three-tier-architecture)
-
-## Requirements
-
-We are developing an API (Application Programming Interface), so we will categorize the requirements into two sections: functional and non-functional. The functional requirements will cover all the functionalities accessible to developers through our API. In contrast, the non-functional requirements will describe the internal operation and behavior of the API, which will not be directly accessible to developers.
-
-The requirements can be found in the [Wiki section](https://github.com/iamcarlosdaniel/keep-api-three-tier/wiki) of the GitHub repository.
